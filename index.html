@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felix Vera | Backend Engineer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <h1>Backend Engineer</h1>
+        <p>Complex systems architecture, database optimization and transactional persistence.</p>
+        <a href="https://www.upwork.com/freelancers/~01e8700098bbbe281b" class="btn-primary">Let's talk about your system</a>
+    </header>
+
+    <main>
+        <section id="proyectos" class="casos-estudio">
+            <h2>Case Studies</h2>
+            <div class="proyectos-grid">
+                <article class="proyecto-card">
+                    <h3>Savings Portfolio Optimization</h3>
+                    <p class="proyecto-meta">Performance | Data Processing</p>
+                    <p class="proyecto-descripcion">
+                        I refactored a savings portfolio reducing processing time from 60 seconds to <10 seconds. I implemented vectorization with NumPy and Pandas, eliminating bottlenecks from nested loops and optimizing memory usage.
+                    </p>
+                    <p class="proyecto-problema"><strong>The Problem:</strong> Report generation was inefficient. Records were extracted from the database, passed to Pandas, converted back to native Python objects, and finally processed using nested for loops with high computational complexity.</p>
+                    <p class="proyecto-solucion"><strong>My Solution:</strong> Completely eliminate iterative loops. I kept the data lifecycle within the Pandas ecosystem, applying high-level vectorized operations, groupby aggregations, and direct matrix calculations on columns.</p>
+                    <div class="proyecto-impacto">
+                        <strong>Impact:</strong> Drastic execution time reduction of over 83%, resulting in more declarative, scalable code with much more efficient CPU and memory usage.
+                    </div>
+                </article>
+
+                <article class="proyecto-card">
+                    <h3>Partner Request Module and Bulk Upload</h3>
+                    <p class="proyecto-meta">Transactions | Django | Database</p>
+                    <p class="proyecto-descripcion">
+                        I created a Partner Request module and Bulk Upload module, ensuring atomic integrity in complex 9-step records and eliminating duplicate errors in the database.
+                    </p>
+                    <div class="proyecto-features">
+                        <p><strong>Service Layer Pattern:</strong> I decoupled business logic from Django views, facilitating maintenance and scalability with cleaner, easier-to-update code.</p>
+                        <p><strong>Atomic Transactions:</strong> Critical process management via @transaction.atomic, ensuring bulk operations under the "all or nothing" principle to prevent inconsistent data.</p>
+                        <p><strong>Resilient Persistence:</strong> Redesigned the workflow (Wizard) migrating from volatile sessions to direct DB persistence, guaranteeing process recovery on failures.</p>
+                        <p><strong>Technical Audit:</strong> Designed an audit table that stores historical states in JSON format, enabling full traceability and recovery of deleted records.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto">
+        <h2>Let's Connect</h2>
+        <p>I'm available to collaborate on challenging backend projects. Contact me through any of these channels:</p>
+        <div class="contact-buttons">
+            <a href="mailto:verafelixbaetcke03@gmail.com" class="contact-btn email">
+                <span class="btn-icon">✉️</span>
+                Email
+            </a>
+        </div>
+        <p class="footer-credit">© 2026 Felix Vera. Backend Engineer.</p>
+    </footer>
+</body>
+</html>
